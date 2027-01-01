@@ -18,13 +18,14 @@ body {
   line-height: 1.6;
 }
 body::before {
+  --background-image: url("src/backgrounds/fond-large.jpg");
   content: "";
   position: fixed;
   inset: 0;
   z-index: 0;
   background:
     linear-gradient(rgba(12, 8, 19, 0.72), rgba(12, 8, 19, 0.90)),
-    url("assets/fond.jpg") center / cover no-repeat;
+    var(--background-image) center / cover no-repeat;
   pointer-events: none;
 }
 .container { max-width: 980px; margin: 0 auto; padding: 0 20px; }
@@ -112,6 +113,7 @@ footer {
   font-size: 0.95rem;
 }
 @media (max-width: 680px) {
+  body::before { --background-image: url("src/backgrounds/fond-small.jpg"); }
   .release { grid-template-columns: 1fr; }
   table, thead, tbody, th, td, tr { display: block; }
   thead { display: none; }
