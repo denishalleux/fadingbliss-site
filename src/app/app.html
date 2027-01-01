@@ -1,0 +1,23 @@
+<header>
+  <div class="container">
+    <a class="brand-title" routerLink="/news" routerLinkActive="active" ariaCurrentWhenActive="page">
+      <img src="assets/logo.png" alt="Fading Bliss" (error)="$any($event.target).style.display = 'none'" />
+      <span>Fading Bliss</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="nav-btn" routerLink="/bio" routerLinkActive="active" ariaCurrentWhenActive="page">Bio</a>
+      <a class="nav-btn" routerLink="/discography" routerLinkActive="active" ariaCurrentWhenActive="page">Discography</a>
+      <a class="nav-btn" routerLink="/live" routerLinkActive="active" ariaCurrentWhenActive="page">Live</a>
+      <a class="nav-btn" routerLink="/links" routerLinkActive="active" ariaCurrentWhenActive="page">Links</a>
+      <a class="nav-btn" routerLink="/contact" routerLinkActive="active" ariaCurrentWhenActive="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <router-outlet />
+</main>
+
+<footer>
+  <div class="container">© {{ year }} Fading Bliss. All rights reserved.</div>
+</footer>

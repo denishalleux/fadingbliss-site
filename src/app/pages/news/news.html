@@ -1,0 +1,13 @@
+<div class="hero">
+  <img src="assets/Band.jpg" alt="Fading Bliss" (error)="$any($event.target).style.display = 'none'" />
+</div>
+<h1>News</h1>
+<div class="news-list">
+  @for (article of articles(); track $index) {
+    <article class="card">
+      @if (article.meta) { <div class="meta">{{ article.meta }}</div> }
+      <h2>{{ article.title }}</h2>
+      <p>{{ article.body }}</p>
+    </article>
+  }
+</div>
